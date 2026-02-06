@@ -148,4 +148,3 @@ ax.set_xlabel("Relative Importance")
 ax.set_ylabel("")
 
 st.pyplot(fig)
-
